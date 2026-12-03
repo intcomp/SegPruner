@@ -1,6 +1,6 @@
 # 🧊 SeGPruner: Semantic–Geometric Visual Token Pruner for 3D Question Answering
 *A semantic-aware and geometry-guided token reduction framework for efficient multi-view 3D question answering.*
-[![Paper](https://img.shields.io/badge/IEEE-TMM-00629B)](#-citation)
+[![Paper](https://img.shields.io/badge/IEEE-TMM-00629B)](https://doi.org/10.1109/TMM.2026.3746714)
 [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/intcomp/SegPruner)
 
 > **News:** SeGPruner has been accepted by *IEEE Transactions on Multimedia (TMM)*.
@@ -117,10 +117,12 @@ Applied without modification to LLaVA-OneVision-7B (default), LLaVA-Video-7B, an
 If you find this work useful, please cite:
 ```bibtex
 @article{li2026segpruner,
-  title   = {SeGPruner: Semantic--Geometric Visual Token Pruner for 3D Question Answering},
   author  = {Li, Wenli and Zhao, Kai and Jiang, Haoran and Yang, Enquan and Su, Yi and Zeng, Dan},
+  title   = {SeGPruner: Semantic-Geometric Visual Token Pruner for 3D Question Answering},
   journal = {IEEE Transactions on Multimedia},
-  year    = {2026}
+  year    = {2026},
+  pages   = {1-14},
+  doi     = {10.1109/TMM.2026.3746714}
 }
 ```
 
